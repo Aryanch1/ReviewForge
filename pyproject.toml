@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reviewforge"
+version = "1.0.0"
+description = "Deterministic code review with exact line comments and full file coverage"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+
+[project.scripts]
+reviewforge = "reviewforge.cli:main"
+
+[tool.setuptools]
+packages = ["reviewforge"]
